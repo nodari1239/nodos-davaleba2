@@ -1,0 +1,89 @@
+*{ 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}  
+body{ 
+    background-color:  hsl(225, 100%, 94%); 
+    background-image: url(pattern-background-desktop.svg); 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+} 
+.div1{ 
+    border: none; 
+    border-radius: 10px;  
+    background-color: white; 
+    width: 450px; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;
+} 
+.img1{ 
+    border-top-left-radius: 10px; 
+    border-top-right-radius: 10px;
+} 
+h1{ 
+    font-weight: bold; 
+    margin-top: 30px;
+} 
+p{ 
+    text-align: center; 
+    width: 60%; 
+    margin-top: 20px;  
+    color: gray;
+} 
+.div2{ 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    margin-top: 20px; 
+    margin-bottom: 30px; 
+    width: 70%; 
+    background-color:hsl(225, 100%, 98%); 
+    border-radius: 10px;
+} 
+.but1{ 
+    background-color: hsl(245, 75%, 52%); 
+    color: white; 
+    border: none; 
+    border-radius: 10px; 
+    padding: 10px 20px; 
+    margin: 20px; 
+    cursor: pointer; 
+    width: 80%; 
+    height: 40px; 
+    transition: 0.3s;
+} 
+.but1:hover{ 
+    background-color:white; 
+    color:  hsl(245, 75%, 60%);
+} 
+.but2{ 
+        background-color: white; 
+    color: hsl(245, 75%, 52%); 
+    border: none; 
+    border-radius: 10px;
+    cursor: pointer; 
+    width: 80%; 
+    height: 40px; 
+    transition: 0.3s; 
+    height: 40px;
+} 
+.but2:hover{ 
+    background-color:hsl(245, 75%, 52%); 
+    color: white; 
+} 
+ 
+
+ 
+
+@media( max-width: 450px){ 
+    .div1{ 
+        width: 344px; 
+    }  
+    .img1{ 
+        width: 344px;
+    }
+}
